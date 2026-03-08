@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Fleuria</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-wrap">
+      <a href="#page1">Page Bleue</a>
+      <a href="#page2">Page Verte</a>
+      <a href="#page3">Page Violette</a>
+    </div>
+  </nav>
+
+  <section class="page page-1" id="page1">
+    <div class="card grid">
+      <div>
+        <span class="badge">Page 1 - Présentation</span>
+        <h1>Bienvenue sur mon Portfolio</h1>
+        <div class="name">MAMILALAINA <span>Fleuria</span></div>
+        <p>Je suis étudiante en L1 à l'EMIT Fianarantsoa, passionnée par le développement front-end et la création d'interfaces modernes.</p>
+        <div class="actions">
+          <a class="btn main" href="#page2">Découvrir mon parcours</a>
+          <a class="btn alt" href="#page3">Me contacter</a>
+        </div>
+      </div>
+      <div class="photo">
+        <img src="fleuriaManjakely.jpg" alt="Photo de profil de Fleuria">
+      </div>
+    </div>
+  </section>
+
+  <section class="page page-2" id="page2">
+    <div class="card">
+      <span class="badge">Page 2 - Formations & Compétences</span>
+      <h1>Mes formations et mes compétences</h1>
+      <div class="grid two">
+        <div>
+          <div class="panel">
+            <h3>Étudiante L1 à l'EMIT</h3>
+            <p>Parcours développement d'application intranet et internet, actuellement en cours de formation.</p>
+          </div>
+          <div class="panel">
+            <h3>Baccalauréat Série S (2024)</h3>
+            <p>Obtenu avec mention Bien.</p>
+          </div>
+          <div class="panel">
+            <h3>BEPC Option A (2020)</h3>
+            <p>Réalisé au lycée VOHIPOSA.</p>
+          </div>
+        </div>
+        <div>
+          <div class="panel">
+            <h3>Informatique bureautique</h3>
+            <p>Excel, PowerPoint et traitement de texte Word.</p>
+          </div>
+          <div class="panel">
+            <h3>Développement web</h3>
+            <p>Création de pages attractives en HTML/CSS et bases d'intégration responsive.</p>
+          </div>
+          <div class="panel">
+            <h3>Programmation</h3>
+            <p>Initiation en Python, avec envie d'aller plus loin.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="page page-3" id="page3">
+    <div class="card grid two">
+      <div>
+        <span class="badge">Page 3 - Contact</span>
+        <h1>Contactez-moi</h1>
+        <div class="panel">
+          <h3>Email</h3>
+          <p>fleuria12@gmail.com</p>
+        </div>
+        <div class="panel">
+          <h3>Téléphone</h3>
+          <p>034 51 452 12 / 033 78 452 12</p>
+        </div>
+        <div class="panel">
+          <h3>Réseaux</h3>
+          <p>Facebook / LinkedIn: Mamilalaina Fleuria</p>
+          <p>GitHub: Fleuria12</p>
+        </div>
+      </div>
+      <div>
+        <div class="panel">
+          <h3>Envoyez un message</h3>
+          <label for="nom">Votre nom</label>
+          <input type="text" id="nom" placeholder="Ex: Rakoto">
+
+          <label for="email">Votre email</label>
+          <input type="email" id="email" placeholder="exemple@gmail.com">
+
+          <label for="message">Votre message</label>
+          <textarea id="message" rows="5" placeholder="Écrivez votre message ici..."></textarea>
+
+          <a href="#" class="btn main btn-send">Envoyer</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Portfolio Fleuria • Merci de votre visite • 2026</p>
+  </footer>
+</body>
+</html>
